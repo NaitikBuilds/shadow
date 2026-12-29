@@ -23,6 +23,7 @@ from dataclasses import dataclass
 # ---------------------------------------------------------------------------
 CHANNEL_VISION_BACKGROUND = "vision_background"
 CHANNEL_NOTIFICATION_SUMMARIZATION = "notification_summarization"
+CHANNEL_SILENT_PAIR = "silent_pair"
 
 DR_P4_09_APPROVED_KEY = "phase4.dr_p4_09_approved"
 
@@ -109,6 +110,7 @@ def register_phase4_consent_channels(store, config=None) -> list[str]:
             added.append(channel)
 
     _ensure(CHANNEL_VISION_BACKGROUND)
+    _ensure(CHANNEL_SILENT_PAIR)
 
     approved = False
     if config is not None:

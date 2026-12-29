@@ -502,6 +502,7 @@ _PHASE4_DEFAULTS: dict = {
     "silent_pair_min_confidence": 0.7,
     "silent_pair_max_per_hour": 4,
     "silent_pair_cooldown_min": 15,
+    "silent_pair_excluded_apps": [],
     # Meeting ASR (DR-P4-04)
     "asr_model_id": "whisper-tiny.en",
     "asr_max_file_mb": 500,
@@ -588,6 +589,7 @@ _PHASE4_LIST_KEYS = frozenset(
         "weaver_excluded_projects",
         "notifications_allowed",
         "notifications_denied",
+        "silent_pair_excluded_apps",
     }
 )
 
